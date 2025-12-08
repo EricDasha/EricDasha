@@ -379,7 +379,7 @@ Windows                  36 mins             █░░░░░░░░░░�
   </tr>
 </table>
 
-<img width="120%" src="https://repobeats.axiom.co/api/embed/7aa7311e6885fc4b499b17d5c47c0cd5cbca9d4d.svg" />
+<img width="120%" src="https://repobeats.axiom.co/api/embed/4a6aacb20bb9a702c773db82a35edf19e92f4ee4.svg" />
 
 <!-- just img 图片 -->
 <img src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/icon.png" /></div>
