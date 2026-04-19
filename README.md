@@ -18,7 +18,6 @@
 
 <!-- <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/jobs.png" /> -->
 
-<p>&emsp;&emsp;嗨，你好，我是谁？自己看去 <a href="https://comblog.dpdns.org/about/">点我</a></p>
 <p>&emsp;&emsp;Hey, hello, who am I? Go figure it out yourself. <a href="https://comblog.dpdns.org/about/">Click me</a></p>
 
 </td></tr>
