@@ -1,38 +1,76 @@
 <div align="center">
 
-  <!-- dynamic typing effect 动态打字效果 -->
-  
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=%22Hello%20world！%22;&center=true&size=27)](https://git.io/typing-svg)
+  <a href="https://github.com/EricDasha">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&width=560&lines=Security+Research;Full-Stack+Development;Automation+%26+Homelab;Take+systems+apart%2C+then+put+them+back." alt="Typing SVG" />
+  </a>
 
+  <h3>你好，我是 EricDasha</h3>
+
+  <p>
+    安全研究 · 全栈开发 · 自动化<br/>
+    喜欢把系统拆开看清楚，再按自己的方式装回去。
+  </p>
+
+  <a href="https://comblog.dpdns.org/">
+    <img src="https://img.shields.io/badge/Blog-comblog.dpdns.org-0f766e?style=flat-square&logo=hexo&logoColor=white" alt="Blog" />
+  </a>
+  <a href="https://github.com/EricDasha?tab=followers">
+    <img src="https://img.shields.io/github/followers/EricDasha?style=flat-square&color=0f766e" alt="Followers" />
+  </a>
+
+</div>
+
+---
+
+## 🚀 在做的事
+
+| 项目 | 说明 |
+| --- | --- |
+| [cloudflare_ip_optimization](https://github.com/EricDasha/cloudflare_ip_optimization) | Cloudflare 优选 IP / 域名，联动 cfnat 自动换池 |
+| [dmMiniPlayer](https://github.com/EricDasha/dmMiniPlayer) | 浏览器视频小窗扩展，维护网页播放器兼容性 |
+| [uecheck](https://github.com/EricDasha/uecheck) | 批量检测 UE4 / UE5 mod 崩溃，无人值守跑 pak |
+| [cleanup_steam_games](https://github.com/EricDasha/cleanup_steam_games) | 清理 Steam 卸载后的遗留目录，带图形界面 |
+| [drg-zh-library](https://github.com/EricDasha/drg-zh-library) | 深岩银河汉化资料库与工具链 |
+
+## 🧰 技术栈
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,vue,nodejs,go,rust,bash,linux,docker,git" alt="Languages and tools" />
+</p>
+
+<p align="center">
+  <img src="assets/icons/kubernetes.svg" alt="kubernetes" width="56" height="56" />
+  <img src="assets/icons/docker.svg" alt="docker" width="56" height="56" />
+  <img src="assets/icons/mysql.svg" alt="mysql" width="56" height="56" />
+  <img src="assets/icons/webpack.svg" alt="webpack" width="56" height="56" />
+  <img src="assets/icons/redux.svg" alt="redux" width="56" height="56" />
+  <img src="assets/icons/java.svg" alt="java" width="56" height="56" />
+  <img src="assets/icons/ts.svg" alt="typescript" width="56" height="56" />
+  <img src="assets/icons/nginx.svg" alt="nginx" width="56" height="56" />
+</p>
+
+## 📊 GitHub
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EricDasha&theme=github_dark" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EricDasha&theme=github_dark" alt="Repos per language" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=EricDasha&theme=github-dark&hide_border=true&border_radius=8" alt="Streak" />
+</p>
+
+## 🐍 贡献
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EricDasha/EricDasha@main/profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EricDasha/EricDasha@main/profile-snake-contrib/github-contribution-grid-snake.svg" />
     <img alt="github-snake" src="https://cdn.jsdelivr.net/gh/EricDasha/EricDasha@main/profile-snake-contrib/github-contribution-grid-snake.svg" />
   </picture>
+</p>
 
-<table>
-  
-<tr><td>
-
-### 👉👈 About Me
-
-<!-- <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/jobs.png" /> -->
-
-<p>&emsp;&emsp;Hey, hello, who am I? Go figure it out yourself. <a href="https://comblog.dpdns.org/about/">Click me</a></p>
-
-</td></tr>
-
-  <picture>
-    <source
-      srcset="https://github-readme-stats.vercel.app/api/wakatime?username=18334550644&layout=compact&text_color=1f2328&bg_color=00000000&hide_border=true&hide_title=true"
-      media="(prefers-color-scheme: light)"
-    />
-    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=18334550644&layout=compact&text_color=f0f6fc&bg_color=00000000&hide_border=true&hide_title=true" />
-  </picture>
-
-</td></tr>
-
-<tr><td> 
+## ⏱️ WakaTime
 
 <!--START_SECTION:waka-->
 **I'm an Early 🐤** 
@@ -75,38 +113,12 @@ VS Code                  13 hrs 16 mins      ███████████�
 Linux                    12 hrs 39 mins      ████████████████████████░   95.38 % 
 Windows                  36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
 ```
+<!--END_SECTION:waka-->
 
+---
 
-<!-- programming tool icon 编程工具图标 -->
-<img src="https://skillicons.dev/icons?i=ps,ai,pr,c,cpp,cs,ts,discord,twitter,mongodb,instagram,idea,git" /><br>
+<div align="center">
 
-<!-- svg（本地自托管，避免第三方图标服务失效） -->
-<img src="assets/icons/kubernetes.svg" alt="kubernetes" width="65" height="65" />
-<img src="assets/icons/js.svg" alt="javascript" width="65" height="65" />
-<img src="assets/icons/mysql.svg" alt="mysql" width="65" height="65" />
-<img src="assets/icons/webpack.svg" alt="webpack" width="65" height="65" />
-<img src="assets/icons/docker.svg" alt="docker" width="65" height="65" />
-<img src="assets/icons/redux.svg" alt="redux" width="65" height="65" />
-<img src="assets/icons/java.svg" alt="java" width="65" height="65" />
-<img src="assets/icons/eslint.svg" alt="eslint" width="65" height="65" />
-<img src="assets/icons/aws.svg" alt="aws" width="65" height="65" />
-<img src="assets/icons/ts.svg" alt="typescript" width="65" height="65" />
-<img src="assets/icons/nginx.svg" alt="nginx" width="65" height="65" /><br>
+  <sub>把复杂留给自己，把简单留给用户。</sub>
 
-<!-- gif -->
-<img height="100" width="100" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/html.webp">
-<img height="100" width="100" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/cssgif.webp">
-<img height="100" width="100" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/vscode.webp">
-<img height="100" width="100" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/react.webp">
-<img height="95" width="95" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/vue.webp">
-<img height="100" width="100" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/python.webp">
-<img height="100" width="100" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/js.webp">
-<img height="100" width="100" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/github.webp">
-
-
-
-<img width="120%" src="https://repobeats.axiom.co/api/embed/4a6aacb20bb9a702c773db82a35edf19e92f4ee4.svg" />
-
-<!-- just img 图片 -->
-<img src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/icon.png" /></div>
 </div>
