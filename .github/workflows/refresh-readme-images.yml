@@ -14,7 +14,7 @@ jobs:
       - id: changed
         uses: tj-actions/changed-files@v44
         with:
-          文件: |
+          files: |
             assets/**/*
             profile-3d-contrib/**/*
             profile-snake-contrib/**/*

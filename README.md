@@ -4,10 +4,10 @@
   
   [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=%22Hello%20world！%22;&center=true&size=27)](https://git.io/typing-svg)
 
-  <picture> 
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/profile-snake-contrib/github-contribution-grid-snake.svg" /> 
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/profile-snake-contrib/github-contribution-grid-snake.svg" /> 
-    <img alt="github-snake" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/profile-snake-contrib/github-contribution-grid-snake.svg" /> 
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/EricDasha/EricDasha@main/profile-snake-contrib/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/EricDasha/EricDasha@main/profile-snake-contrib/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://cdn.jsdelivr.net/gh/EricDasha/EricDasha@main/profile-snake-contrib/github-contribution-grid-snake.svg" />
   </picture>
 
 <table>
@@ -22,13 +22,13 @@
 
 </td></tr>
 
-  />
-  <source
-    srcset="https://github-readme-stats.vercel.app/api/wakatime?username=18334550644&layout=compact&text_color=1f2328&bg_color=00000000&hide_border=true&hide_title=true"
-    media="(prefers-color-scheme: light)"
-  />
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=18334550644&layout=compact&text_color=f0f6fc&bg_color=00000000&hide_border=true&hide_title=true" />
-</picture>
+  <picture>
+    <source
+      srcset="https://github-readme-stats.vercel.app/api/wakatime?username=18334550644&layout=compact&text_color=1f2328&bg_color=00000000&hide_border=true&hide_title=true"
+      media="(prefers-color-scheme: light)"
+    />
+    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=18334550644&layout=compact&text_color=f0f6fc&bg_color=00000000&hide_border=true&hide_title=true" />
+  </picture>
 
 </td></tr>
 
@@ -80,18 +80,18 @@ Windows                  36 mins             █░░░░░░░░░░�
 <!-- programming tool icon 编程工具图标 -->
 <img src="https://skillicons.dev/icons?i=ps,ai,pr,c,cpp,cs,ts,discord,twitter,mongodb,instagram,idea,git" /><br>
 
-<!-- svg -->
-<img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/webpack-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /> 
-<img src="https://techstack-generator.vercel.app/redux-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/eslint-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" /><br>
+<!-- svg（本地自托管，避免第三方图标服务失效） -->
+<img src="assets/icons/kubernetes.svg" alt="kubernetes" width="65" height="65" />
+<img src="assets/icons/js.svg" alt="javascript" width="65" height="65" />
+<img src="assets/icons/mysql.svg" alt="mysql" width="65" height="65" />
+<img src="assets/icons/webpack.svg" alt="webpack" width="65" height="65" />
+<img src="assets/icons/docker.svg" alt="docker" width="65" height="65" />
+<img src="assets/icons/redux.svg" alt="redux" width="65" height="65" />
+<img src="assets/icons/java.svg" alt="java" width="65" height="65" />
+<img src="assets/icons/eslint.svg" alt="eslint" width="65" height="65" />
+<img src="assets/icons/aws.svg" alt="aws" width="65" height="65" />
+<img src="assets/icons/ts.svg" alt="typescript" width="65" height="65" />
+<img src="assets/icons/nginx.svg" alt="nginx" width="65" height="65" /><br>
 
 <!-- gif -->
 <img height="100" width="100" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/html.webp">
