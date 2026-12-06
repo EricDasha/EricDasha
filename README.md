@@ -7,26 +7,6 @@
   </picture>
 
 <table>
-  
-<tr><td>
-
-### 👉👈 About Me
-
-<!-- <img align="right" width="88" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/jobs.png" /> -->
-
-<p>&emsp;&emsp;Hey, hello, who am I? Go figure it out yourself. <a href="https://comblog.dpdns.org/about/">Click me</a></p>
-
-</td></tr>
-
-  <picture>
-    <source
-      srcset="https://github-readme-stats.vercel.app/api/wakatime?username=18334550644&layout=compact&text_color=1f2328&bg_color=00000000&hide_border=true&hide_title=true"
-      media="(prefers-color-scheme: light)"
-    />
-    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=18334550644&layout=compact&text_color=f0f6fc&bg_color=00000000&hide_border=true&hide_title=true" />
-  </picture>
-
-</td></tr>
 
 <tr><td> 
 
@@ -100,8 +80,6 @@ Windows                  36 mins             █░░░░░░░░░░�
 <img height="100" width="100" src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/github.webp">
 
 
-
-<img width="120%" src="https://repobeats.axiom.co/api/embed/4a6aacb20bb9a702c773db82a35edf19e92f4ee4.svg" />
 
 <!-- just img 图片 -->
 <img src="https://cdn.jsdelivr.net/gh/wenjiew-astro/wenjiew-astro/assets/images/icon.png" /></div>
